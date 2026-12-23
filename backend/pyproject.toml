@@ -1,0 +1,18 @@
+[project]
+name = "printhub-backend"
+version = "1.0.0"
+description = "PrintHub - Selbst gehostete 3D-Druck-Verwaltungsplattform (Backend)"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W", "B", "UP"]
+ignore = ["E501", "B008"]
